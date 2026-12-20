@@ -6,6 +6,7 @@ A project repository for Game_Character.
 
 - `Game_Character.py`
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 
